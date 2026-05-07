@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "src",
+			"path": ".."
+		},
+		{
+			"name": "examen23308060610434LvL",
+			"path": "../../../../examen23308060610434LvL"
+		},
+		{
+			"name": ".vscode",
+			"path": "../../.vscode"
+		},
+		{
+			"name": ".venv",
+			"path": "../../.venv"
+		}
+	],
+	"settings": {}
+}
